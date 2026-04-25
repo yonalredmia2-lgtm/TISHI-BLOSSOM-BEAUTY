@@ -1,0 +1,170 @@
+/* Navigation Container for Alignment */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    /* Puts logo on left, links on right */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logo Styling */
+.logo img {
+    height: 60px;
+    /* Adjust this height to fit your logo design */
+    width: auto;
+    /* Maintains the logo's proportions */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+    /* Slight zoom when hovering */
+}
+
+/* Ensure links stay centered/aligned */
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* Icon Detail Section */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-item:hover {
+    transform: translateX(10px);
+    background: #fffafa;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: #d88eb5;
+    width: 50px;
+    height: 50px;
+    background: #ffe6f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.info-text h4 {
+    margin: 0;
+    color: #b05c89;
+    font-size: 1.1rem;
+}
+
+.info-text p {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+/* Form Section */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline-color: #d88eb5;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #d88eb5;
+    /* A soft floral pink */
+    padding: 15px 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ffe6f2;
+}
+
+@media (max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+
+  background-color: #f89cea; /* Kalu pata background ekak */
+
+  color: rgb(20, 2, 17); /* Sudu pata akuru */
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 50px; /* Page eke anith content walin thaba ganna parathara */
+
+}
+
+.footer-content {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 80px;
+   margin-top: 15px;
+   flex-wrap: wrap;
+  
+
+}
+.footer-contact apan{
+    font-size: 16px;
+    white-space: nowerap;
+}
+.footer-contact a{
+    color: #4da6ff;
+    text-decoration: none;
+}
+.footer-contact a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,471 @@
+ /* Base Desktop Styles */
+ .menu-toggle {
+     display: none;
+     /* Hide on desktop */
+     flex-direction: column;
+     cursor: pointer;
+     background: none;
+     border: none;
+ }
+
+ .menu-toggle span {
+     width: 25px;
+     height: 3px;
+     background-color: white;
+     margin: 2px 0;
+     transition: 0.4s;
+ }
+
+ /* Mobile Styles (Screens smaller than 768px) */
+ @media (max-width: 768px) {
+     .menu-toggle {
+         display: flex;
+         /* Show toggle button */
+     }
+
+     .nav-links {
+         display: none;
+         /* Hide links by default on mobile */
+         flex-direction: column;
+         position: absolute;
+         top: 70px;
+         /* Adjust based on your nav height */
+         left: 0;
+         width: 100%;
+         background-color: rgba(216, 142, 181, 0.95);
+         /* Your brand color #d88eb5 with transparency */
+         text-align: center;
+     }
+
+     /* This class will be added by JavaScript when clicked */
+     .nav-links.active {
+         display: flex;
+     }
+
+     .nav-links a {
+         padding: 15px;
+         border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+     }
+ }
+
+ /* Hero Background for the whole page */
+ .hero-background {
+     min-height: 100vh;
+     background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('logo04.jpeg');
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+ }
+
+ /* Translucent container for the forms */
+ .container {
+     background: rgba(255, 255, 255, 0.151);
+     /* White with 85% opacity */
+     -webkit-backdrop-filter: blur(10px);
+     backdrop-filter: blur(10px);
+     /* Modern blur effect */
+     max-width: 450px;
+     margin: 60px auto;
+     padding: 40px;
+     border-radius: 20px;
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+     text-align: center;
+ }
+
+ /* Form Styling */
+ .form-input {
+     width: 100%;
+     padding: 12px;
+     margin: 10px 0 20px 0;
+     border: 1px solid #dddddd9f;
+     border-radius: 8px;
+     box-sizing: border-box;
+     /* Prevents input from overflowing */
+ }
+
+ .btn {
+     background-color: #f7369d;
+     /* Your floral pink */
+     color: rgb(250, 86, 86);
+     padding: 12px 30px;
+     border: none;
+     border-radius: 50px;
+     cursor: pointer;
+     font-weight: bold;
+     width: 100%;
+     transition: 0.3s;
+ }
+
+ .btn:hover {
+     background-color: #f7359c;
+ }
+
+ /* style1.css */
+
+ .hero-background {
+     /* Replace 'background.jpeg' with your image name */
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('logo04.jpeg');
+
+     /* This makes the image cover the entire screen */
+     height: 100vh;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+
+     /* Alignment for your text */
+     display: flex;
+     flex-direction: column;
+ }
+
+ /* Optional: Improve text readability against the new dark background */
+ .hero-content h1 {
+     color: #ffffff;
+     text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+     font-size: 4rem;
+ }
+
+ .hero-content p {
+     color: #fce4ec;
+     /* A very light pink to match the flowers */
+     font-size: 1.4rem;
+     max-width: 600px;
+     margin: 0 auto 30px;
+ }
+
+ nav {
+     background-color: rgba(0, 0, 0, 0.5);
+     /* Semi-transparent black */
+     -webkit-backdrop-filter: blur(8px);
+     /* Modern frosted glass effect */
+     backdrop-filter: blur(8px);
+     /* Modern frosted glass effect */
+ }
+
+ /* Navigation Container for Alignment */
+ .nav-container {
+     display: flex;
+     justify-content: space-between;
+     /* Puts logo on left, links on right */
+     align-items: center;
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
+
+ /* Logo Styling */
+ .logo img {
+     height: 60px;
+     /* Adjust this height to fit your logo design */
+     width: auto;
+     /* Maintains the logo's proportions */
+     display: block;
+     transition: transform 0.3s ease;
+ }
+
+ .logo img:hover {
+     transform: scale(1.05);
+     /* Slight zoom when hovering */
+ }
+
+ /* Ensure links stay centered/aligned */
+ .nav-links {
+     display: flex;
+     gap: 15px;
+ }
+
+
+
+ /* Responsive adjustment for mobile */
+ @media (max-width: 768px) {
+     .nav-container {
+         flex-direction: column;
+         gap: 10px;
+     }
+ }
+
+ /* Specific Styles for a Full-Screen Home Page */
+ body,
+ html {
+     height: 100%;
+     margin: 0;
+     overflow: hidden;
+     /* Prevents scrollbars if content fits */
+ }
+
+ .hero-background {
+     /* Replace 'flower-shop-bg.jpg' with your actual image path */
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('logo04.jpeg');
+     height: 100%;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     display: flex;
+     flex-direction: column;
+ }
+
+ .hero-content {
+     flex: 1;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+     color: white;
+     padding: 20px;
+ }
+
+ .hero-content h1 {
+     font-size: 4rem;
+     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+     margin-bottom: 10px;
+     font-family: 'Georgia', serif;
+ }
+
+ .hero-content p {
+     font-size: 1.5rem;
+     text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+     max-width: 700px;
+     margin-bottom: 30px;
+ }
+
+ .hero-btn {
+     padding: 15px 40px;
+     background-color: #d88eb5;
+     color: white;
+     text-decoration: none;
+     border-radius: 50px;
+     font-size: 1.2rem;
+     font-weight: bold;
+     transition: 0.3s;
+     border: 2px solid transparent;
+ }
+
+ .hero-btn:hover {
+     background-color: transparent;
+     border-color: white;
+     transform: scale(1.05);
+ }
+
+ /* Adjust navigation to be transparent on home page */
+ nav {
+     background-color: rgba(216, 142, 181, 0.8);
+     -webkit-backdrop-filter: blur(5px);
+     backdrop-filter: blur(5px);
+     z-index: 10;
+ }
+
+
+ /* style.css */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ /* Global Background Setup */
+ body {
+     /* Replace 'flower-shop-bg.jpg' with your actual image file name */
+     background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url('logo04.jpeg');
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     color: #333;
+ }
+
+ /* Navigation Bar */
+ nav {
+     background-color: #d88eb5;
+     /* A soft floral pink */
+     padding: 15px 20px;
+     text-align: center;
+ }
+
+ nav a {
+     color: rgb(34, 4, 4);
+     text-decoration: none;
+     margin: 0 15px;
+     font-weight: bold;
+     font-size: 1.1rem;
+ }
+
+ nav a:hover {
+     color: #ffe6f2;
+ }
+
+ /* Container for page content */
+ .container {
+     max-width: 1200px;
+     margin: 40px auto;
+     padding: 20px;
+     background-color: rgba(255, 255, 255, 0.9);
+     /* Slight white background to make text readable over the background image */
+     border-radius: 10px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+
+ /* Centered Title for Shop Page */
+ .centered-title {
+     text-align: center;
+     font-size: 2.5rem;
+     color: #b05c89;
+     margin-bottom: 30px;
+     border-bottom: 2px solid #b05c89;
+     display: inline-block;
+     padding-bottom: 10px;
+ }
+
+ .title-wrapper {
+     text-align: center;
+     /* Ensures the inline-block title is centered on the page */
+ }
+
+ /* Grid for the 57 Products */
+ .product-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+     gap: 20px;
+ }
+
+ .product-card {
+     background: white;
+     border: 1px solid #ddd;
+     border-radius: 8px;
+     padding: 15px;
+     text-align: center;
+     transition: transform 0.3s;
+ }
+
+ .product-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+ }
+
+ .product-image {
+     width: 100%;
+     height: 200px;
+     object-fit: cover;
+     border-radius: 5px;
+     background-color: #eee;
+     /* Placeholder color before images load */
+     margin-bottom: 15px;
+ }
+
+ .product-card h3 {
+     color: #555;
+     margin-bottom: 10px;
+ }
+
+ .btn {
+     display: inline-block;
+     padding: 8px 15px;
+     background-color: #d88eb5;
+     color: white;
+     text-decoration: none;
+     border-radius: 5px;
+     border: none;
+     cursor: pointer;
+ }
+
+ /* Specific styles for this page */
+ .info-section {
+     display: flex;
+     gap: 30px;
+     flex-wrap: wrap;
+     margin-top: 40px;
+ }
+
+ .info-box {
+     flex: 1;
+     min-width: 300px;
+     padding: 25px;
+     background: #fffafa;
+     /* Snow white floral tint */
+     border-left: 5px solid #d88eb5;
+     border-radius: 5px;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+ }
+
+ .info-box h3 {
+     color: #b05c89;
+     margin-bottom: 15px;
+     text-transform: uppercase;
+     letter-spacing: 1px;
+ }
+
+ .info-box p {
+     line-height: 1.6;
+     font-size: 0.95rem;
+ }
+
+ /* Fix: Change hidden to auto */
+ body,
+ html {
+     height: 100%;
+     margin: 0;
+     overflow: auto;
+     /* Changed from hidden */
+ }
+
+ .hero-background {
+     min-height: 100vh;
+     /* Use min-height so it can expand */
+     width: 100%;
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     display: flex;
+     flex-direction: column;
+     /* Remove 'overflow: hidden' if it exists here too */
+ }
+
+ .container {
+     max-width: 1200px;
+     margin: 40px auto;
+     padding: 20px;
+     height: auto;
+     /* Ensures the container grows as you add products */
+     overflow: visible;
+ }
+
+ .footer {
+
+  background-color:  #f89cea; /* Kalu pata background ekak */
+
+  color: rgb(15, 1, 13); /* Sudu pata akuru */
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 50px; /* Page eke anith content walin thaba ganna parathara */
+
+}
+
+
+
+.footer-content {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 80px;
+   margin-top: 15px;
+   flex-wrap: wrap;
+  
+
+}
+.footer-contact apan{
+    font-size: 16px;
+    white-space: nowerap;
+}
+.footer-contact a{
+    color: #4da6ff;
+    text-decoration: none;
+}
+.footer-contact a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,49 @@
+/* Base Desktop Styles */
+.menu-toggle {
+    display: none;
+    /* Hide on desktop */
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 2px 0;
+    transition: 0.4s;
+}
+
+/* Mobile Styles (Screens smaller than 768px) */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+        /* Show toggle button */
+    }
+
+    .nav-links {
+        display: none;
+        /* Hide links by default on mobile */
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        /* Adjust based on your nav height */
+        left: 0;
+        width: 100%;
+        background-color: rgba(216, 142, 181, 0.95);
+        /* Your brand color #d88eb5 with transparency */
+        text-align: center;
+    }
+
+    /* This class will be added by JavaScript when clicked */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}

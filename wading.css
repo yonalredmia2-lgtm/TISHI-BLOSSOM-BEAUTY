@@ -1,0 +1,60 @@
+/* Adding a quick footer style for your social icons */
+footer {
+    padding: 40px 0;
+    background: #fff;
+    text-align: center;
+    border-top: 1px solid #eee;
+    margin-top: 50px;
+}
+
+.social-links a {
+    font-size: 24px;
+    margin: 0 15px;
+    color: #333;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #e4405f;
+    /* Brand pink color */
+}
+
+.footer {
+
+  background-color:  #f8178f; /* Kalu pata background ekak */
+
+  color: #0c0107; /* Sudu pata akuru */
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 50px; /* Page eke anith content walin thaba ganna parathara */
+
+}
+
+.footer-content {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 80px;
+   margin-top: 15px;
+   flex-wrap: wrap;
+  
+
+}
+.footer-contact apan{
+    font-size: 16px;
+    white-space: nowerap;
+}
+.footer-contact a{
+    color: #4da6ff;
+    text-decoration: none;
+}
+.footer-contact a:hover{
+    text-decoration: underline;
+}
